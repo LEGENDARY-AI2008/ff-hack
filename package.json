@@ -1,0 +1,12 @@
+{
+  "name": "ff-relay",
+  "version": "1.0.0",
+  "description": "Free Fire low-latency relay proxy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
